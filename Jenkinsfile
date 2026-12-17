@@ -1,4 +1,4 @@
-﻿// CI/CD pipeline: Jenkins validates and verifies, ArgoCD deploys (GitOps).
+// CI/CD pipeline: Jenkins validates and verifies, ArgoCD deploys (GitOps).
 //
 //   any branch : Lint -> Render + schema check -> Package        (CI)
 //   main only  : -> ArgoCD refresh/sync/wait -> revision check -> smoke test   (CD verification)
