@@ -4,7 +4,7 @@ replicaCount: 1
 config:
   appMode: dev
   appColor: lightyellow
-  message: "DEV environment"
+  message: "Alex environment"
 
 service:
   type: NodePort
